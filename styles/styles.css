@@ -25,6 +25,9 @@
     /* Tipografías */
     --fuente-titulos: 'Barlow Condensed', 'Arial Narrow', sans-serif;
     --fuente-cuerpo: 'Barlow', Arial, sans-serif;
+
+    /* Espaciado y tamaños */
+    --radio: 6px;
 }
 
 
@@ -89,22 +92,31 @@ img {
     color: var(--color-acento);
 }
 
+.nav {
+    display: flex;
+    align-items: center;
+}
+
 .menu {
     list-style: none;
     display: flex;
     gap: 1.5rem;
 }
 
+.menu-item {
+    font-weight: 600;
+}
+
 .menu-link {
     background-color: var(--color-acento);
     color: var(--color-primario);
     padding: 0.5rem 1rem;
-    border-radius: 6px;
+    border-radius: var(--radio);
     transition: background-color 0.2s;
 }
 
 .menu-link:hover {
-    background-color: var(--color-texto-claro);     
+    background-color: var(--color-texto-claro);
 }
 
 
@@ -121,6 +133,11 @@ img {
     text-align: center;
 }
 
+.subtitulo-hero {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
 .seccion {
     display: flex;
     flex-wrap: wrap;
@@ -128,7 +145,7 @@ img {
     padding: 1.25rem;
     margin-bottom: 1.25rem;
     background-color: var(--color-superficie);
-    border-radius: 6px;
+    border-radius: var(--radio);
 }
 
 .titulo-seccion {
@@ -143,12 +160,22 @@ img {
 .tarjeta {
     flex: 1 1 300px;
     padding: 1.25rem;
-    border-radius: 6px;
+    border-radius: var(--radio);
     background-color: var(--color-fondo);
 }
 
 .tarjeta-ancha {
     flex-basis: 100%;
+}
+
+.tarjeta-titulo {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.lista {
+    padding-left: 1.25rem;
 }
 
 
@@ -165,7 +192,7 @@ img {
     width: 300px;
     height: 267px;
     object-fit: cover;
-    border-radius: 6px;
+    border-radius: var(--radio);
 }
 
 .figura figcaption {
@@ -195,7 +222,7 @@ img {
     width: 100%;
     padding: 0.75rem;
     border: 1px solid var(--color-borde);
-    border-radius: 6px;
+    border-radius: var(--radio);
     font-family: inherit;
 }
 
@@ -204,7 +231,7 @@ img {
     color: var(--color-primario);
     padding: 0.75rem 1.5rem;
     border: none;
-    border-radius: 6px;
+    border-radius: var(--radio);
     font-weight: 600;
     font-family: inherit;
     cursor: pointer;
@@ -229,6 +256,13 @@ img {
     display: flex;
     gap: 1rem;
     list-style: none;
+    justify-content: center;
+}
+
+.red-item {
+    font-weight: 600;
+    display: flex;
+    align-items: center;
 }
 
 .red-enlace {
@@ -238,4 +272,10 @@ img {
 
 .red-enlace:hover {
     color: var(--color-acento);
+}
+
+.copyright {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    text-align: center;
 }
