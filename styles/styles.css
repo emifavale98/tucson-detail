@@ -95,6 +95,18 @@ img {
     gap: 1.5rem;
 }
 
+.menu-link {
+    background-color: var(--color-acento);
+    color: var(--color-primario);
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.menu-link:hover {
+    background-color: var(--color-texto-claro);     
+}
+
 
 /* ---------- 4. CONTENIDO PRINCIPAL ---------- */
 
@@ -196,6 +208,12 @@ img {
     font-weight: 600;
     font-family: inherit;
     cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.boton:hover {
+    background-color: var(--color-primario);
+    color: var(--color-texto-claro);
 }
 
 
@@ -211,4 +229,13 @@ img {
     display: flex;
     gap: 1rem;
     list-style: none;
+}
+
+.red-enlace {
+    color: var(--color-texto-claro);
+    transition: color 0.2s;
+}
+
+.red-enlace:hover {
+    color: var(--color-acento);
 }
