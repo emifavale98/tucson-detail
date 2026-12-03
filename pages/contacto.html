@@ -40,42 +40,42 @@
     <main>
         <h1 class="titulo-principal">Contacto</h1>
         <section class="seccion">
-            <h2 class="titulo-seccion">Pedí tu turno</h2>
+            <h2 class="titulo-seccion">Hablemos de tu auto</h2>
             <article class="tarjeta">
-                <h3 class="titulo-tarjeta">¿Tienes dudas?</h3>
-                <p class="texto-tarjeta">Llámanos o escribinos un mensaje y te respondemos a la brevedad.</p>
+                <h3 class="tarjeta-titulo">¿Tenés dudas?</h3>
+                <p>Llamanos o escribinos un mensaje y te respondemos a la brevedad.</p>
             </article>
             <article class="tarjeta">
-                <h3 class="titulo-tarjeta">Donde nos encontrás</h3>
-                <p class="texto-tarjeta">Visitanos en nuestra dirección: Av. Siempre Viva 1234, Buenos Aires.</p>
+                <h3 class="tarjeta-titulo">Pedí tu turno</h3>
+                <p>Completá el formulario y nos pondremos en contacto para coordinar tu turno.</p>
+                <form class="formulario" action="#" method="post">
+                    <label for="nombre">Nombre</label>
+                    <input class="campo" type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                    <label for="email">Correo electrónico</label>
+                    <input class="campo" type="email" id="email" name="email" placeholder="nombre@ejemplo.com" required>
+
+                    <label for="telefono">Teléfono</label>
+                    <input class="campo" type="tel" id="telefono" name="telefono" placeholder="11 1234 5678">
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea class="campo" id="mensaje" name="mensaje" rows="5" placeholder="Contanos qué servicio necesitás y qué auto tenés" required></textarea>
+
+                    <input class="boton" type="submit" value="Enviar consulta">
+                </form>
             </article>
-            <form class="formulario" action="#" method="post">
-                <label for="nombre">Nombre</label>
-                <input class="campo" type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
-
-                <label for="email">Correo electrónico</label>
-                <input class="campo" type="email" id="email" name="email" placeholder="nombre@ejemplo.com" required>
-
-                <label for="telefono">Teléfono</label>
-                <input class="campo" type="tel" id="telefono" name="telefono" placeholder="11 1234 5678">
-
-                <label for="mensaje">Mensaje</label>
-                <textarea class="campo" id="mensaje" name="mensaje" rows="5" placeholder="Contanos qué servicio necesitás y qué auto tenés" required></textarea>
-
-                <input class="boton" type="submit" value="Enviar consulta">
-            </form>
-        </section>
-        <section class="seccion">
-            <h2 class="titulo-seccion">Dónde encontrarnos</h2>
-            <p>Dirección: Av. Siempre Viva 1234, Buenos Aires.</p>
-            <ul class="lista">
-                <li>Lunes a viernes: de 9 a 18 h</li>
-                <li>Sábados: de 9 a 13 h</li>
-            </ul>
-            <figure class="figura">
-                <img src="../assets/pulido.jpg" alt="Proceso de pulido camioneta negra">
-                <figcaption>Te esperamos en el taller.</figcaption>
-            </figure>
+            <article class="tarjeta">
+                <h3 class="tarjeta-titulo">Dónde nos encontrás</h3>
+                <p>Dirección: Av. Siempre Viva 1234, Buenos Aires.</p>
+                <ul class="lista">
+                    <li>Lunes a viernes: de 9 a 18 h</li>
+                    <li>Sábados: de 9 a 13 h</li>
+                </ul>
+                <figure class="figura">
+                    <img src="../assets/pulido.jpg" alt="Proceso de pulido camioneta negra">
+                    <figcaption>Te esperamos en el taller.</figcaption>
+                </figure>
+            </article>
         </section>
     </main>
     <!-- Pie -->
