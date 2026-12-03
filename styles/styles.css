@@ -20,6 +20,7 @@
     --color-superficie: #ffffff;
     --color-texto: #12161c;
     --color-texto-claro: #f2f4f6;
+    --color-borde: #6b6c6d;
 
     /* Tipografías */
     --fuente-titulos: 'Barlow Condensed', 'Arial Narrow', sans-serif;
@@ -170,7 +171,35 @@ img {
 }
 
 
-/* ---------- 6. FOOTER ---------- */
+/* ---------- 6. FORMULARIO ---------- */
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.campo {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.boton {
+    background-color: var(--color-acento);
+    color: var(--color-primario);
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* ---------- 7. FOOTER ---------- */
 
 .footer {
     padding: 1.25rem;
