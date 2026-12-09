@@ -16,9 +16,9 @@ Se utilizó HTML5 y CSS.
 tucson-detail/
 ├── index.html
 ├── pages/
+│   ├── sobre-mi.html
 │   ├── servicios.html
-│   ├── precios.html
-│   ├── galeria.html
+│   ├── proyectos.html
 │   └── contacto.html
 ├── assets/
 │   └── (las imágenes)
