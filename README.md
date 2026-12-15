@@ -4,11 +4,11 @@ Tucson Detail es un taller de detailing. Como mis hobbies y pasiones son los aut
 
 ## Páginas
 
-El sitio tiene 5 páginas: Inicio, Servicios, Precios, Galería y Contacto.
+El sitio tiene 5 páginas: Inicio, Sobre mí, Servicios, Proyectos y Contacto.
 
 ## Tecnologías
 
-Se utilizó HTML5 y CSS.
+Se utilizó HTML5, CSS3 (Flexbox, Grid y Media Queries).
 
 ## Estructura de carpetas
 
