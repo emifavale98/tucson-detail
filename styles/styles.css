@@ -149,9 +149,22 @@ img {
     border-radius: var(--radio);
 }
 
+.seccion-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "titulo" 
+    "lavados" 
+    "pulido"
+    "ppf" 
+    "sellado";
+    gap: 1.25rem;
+}
+
 .titulo-seccion {
     flex-basis: 100%;
     margin-bottom: 1rem;
+    grid-area: titulo;
 }
 
 .texto-seccion {
@@ -159,6 +172,8 @@ img {
 }
 
 .tarjeta {
+    display: flex;
+    flex-direction: column;
     flex: 1 1 300px;
     padding: 1.25rem;
     border-radius: var(--radio);
@@ -175,6 +190,22 @@ img {
     margin-bottom: 0.5rem;
 }
 
+.area-lavados {
+    grid-area: lavados;
+}
+
+.area-pulido {
+    grid-area: pulido;
+}
+
+.area-ppf {
+    grid-area: ppf;
+}
+
+.area-sellado {
+    grid-area: sellado;
+}
+
 .lista {
     padding-left: 1.25rem;
 }
@@ -186,6 +217,7 @@ img {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
+    margin-top: auto;
     margin-bottom: 1rem;
 }
 
@@ -290,7 +322,26 @@ img {
         align-items: center;
     }
 
+    .seccion-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "titulo titulo"
+            "lavados lavados"
+            "pulido ppf"
+            "sellado sellado";
+    }
+
     .menu {
         gap: 1.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .seccion-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "titulo titulo titulo"
+            "lavados lavados lavados"
+            "pulido ppf sellado";
     }
 }
