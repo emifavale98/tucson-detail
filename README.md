@@ -2,6 +2,8 @@
 
 Tucson Detail es un taller de detailing. Como mis hobbies y pasiones son los autos, decidí encarar el proyecto por ese lado, combinando dos cosas que me gustan: los autos y la programación, en la cual estoy aprendiendo.
 
+Sitio publicado: https://emifavale98.github.io/tucson-detail/
+
 ## Páginas
 
 El sitio tiene 5 páginas: Inicio, Sobre mí, Servicios, Proyectos y Contacto.
