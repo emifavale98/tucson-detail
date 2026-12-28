@@ -8,7 +8,7 @@ El sitio tiene 5 páginas: Inicio, Sobre mí, Servicios, Proyectos y Contacto.
 
 ## Tecnologías
 
-Se utilizó HTML5, CSS3 (Flexbox, Grid y Media Queries).
+Se utilizó HTML5, CSS3 (Flexbox, Grid y Media Queries) y Bootstrap 5.3 (navbar, carousel, acordeón y modal).
 
 ## Estructura de carpetas
 
