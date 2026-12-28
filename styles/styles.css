@@ -214,12 +214,12 @@ img {
 
 /* ---------- 5. IMÁGENES ---------- */
 
-.figura {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    margin-top: auto;
-    margin-bottom: 1rem;
+.figura img {
+    flex: 1 1 15rem;
+    max-width: 100%;
+    aspect-ratio: 9 / 8;
+    object-fit: cover;
+    border-radius: var(--radio);
 }
 
 .figura img {
