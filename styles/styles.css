@@ -224,7 +224,7 @@ img {
 
 .figura img {
     flex: 1 1 15rem;
-    max-width: 100%;
+    max-width: 30rem;
     aspect-ratio: 9 / 8;
     object-fit: cover;
     border-radius: var(--radio);
