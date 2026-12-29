@@ -160,6 +160,7 @@ img {
     display: flex;
     flex-direction: column;
     flex: 1 1 300px;
+    min-width: 0;
     padding: 1.25rem;
     border-radius: var(--radio);
     background-color: var(--color-fondo);
@@ -208,6 +209,7 @@ img {
 
 .figura img {
     flex: 1 1 15rem;
+    min-width: 0;
     max-width: 30rem;
     aspect-ratio: 9 / 8;
     object-fit: cover;
